@@ -1,0 +1,116 @@
+@charset "UTF-8";
+
+
+/* Fonte padrão e reset */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+
+/* Header com imagem de banner */
+.banner-header {
+  background: url('../imagens/banner.png') no-repeat center center;
+  background-size: cover;
+  height: 200px;
+  width: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  text-align: center;
+}
+
+
+/* Cabeçalho */
+header {
+  background-color: #141414;
+  padding: 20px;
+}
+
+
+header h1 {
+  color: #e50914;
+  margin: 0;
+  font-size: 28px;
+}
+
+
+/* Navegação */
+nav {
+  background-color: #141414;
+  padding: 20px;
+  border-bottom: 2px solid #e50914;
+}
+nav h2 {
+  color: #e50914;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+/* Lista de links */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+nav li {
+  margin-bottom: 10px;
+}
+/* Estilo dos links */
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: #e50914;
+  text-decoration: underline;
+}
+
+
+/* Seção de Lançamentos */
+.section {
+  padding: 20px;
+}
+
+.section h2 {
+  color: #e50914;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.filmes {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.filmes img {
+  width: 160px;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+
+.filmes img:hover {
+  transform: scale(1.05);
+}
+
+
+a {
+  text-decoration: none;
+}
+
+
+/* Rodapé */
+footer {
+  background-color: #141414;
+  color: #999;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
